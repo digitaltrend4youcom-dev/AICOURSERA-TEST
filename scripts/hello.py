@@ -1,1 +1,1 @@
-print("git complete ")
+print("git completed")
